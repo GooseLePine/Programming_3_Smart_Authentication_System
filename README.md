@@ -44,7 +44,8 @@
 
 ## 5. Circuit Photo
 
-<img width="4000" height="3000" alt="Breadboard Layout" src="https://github.com/user-attachments/assets/0aad1a52-acf5-4b2b-8534-75f44a9341bb" />
+<img width="2958" height="2219" alt="AdobeExpressPhotos_008afcae47e644b39a5184ac754db84f_Edited" src="https://github.com/user-attachments/assets/9d5701a7-8d0a-44b9-bb4e-dd2229238ee4" />
+
 
 
 ---
