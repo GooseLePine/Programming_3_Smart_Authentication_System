@@ -44,7 +44,8 @@
 
 ## 5. Circuit Photo
 
-<img width="2958" height="2219" alt="AdobeExpressPhotos_008afcae47e644b39a5184ac754db84f_Edited" src="https://github.com/user-attachments/assets/9d5701a7-8d0a-44b9-bb4e-dd2229238ee4" />
+<img width="2760" height="2854" alt="AdobeExpressPhotos_a3bf4c27e65b48ce8d16b1b7c5090473_CopyEdited" src="https://github.com/user-attachments/assets/5bdfb70c-b677-4a05-806d-35eae73170af" />
+
 
 
 
